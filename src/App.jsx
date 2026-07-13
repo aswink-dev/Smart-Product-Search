@@ -41,7 +41,7 @@ function App() {
   }, [debouncedSearch]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-indigo-50">
+    <div className="min-h-screen bg-linear-to-br from-slate-50 via-white to-indigo-50">
       {/* Hero Section */}
       <header className="px-6 pt-16 pb-10 text-center">
         <h1 className="text-5xl font-extrabold text-gray-900">
@@ -85,7 +85,7 @@ function App() {
 
         {/* No Results */}
         {!loading && !error && debouncedSearch && products.length === 0 && (
-          <Message text="No products found." type="error" />
+          <Message text="No products found." type="info" />
         )}
 
         {/* Products */}
