@@ -16,6 +16,19 @@ A modern React application that allows users to search products with a **debounc
 
 ---
 
+## 🌐 Live Demo
+
+🔗 **Live Website:** (https://smart-product-search-rho.vercel.app/)
+
+---
+
+## 📸 Screenshot
+
+<img width="1366" height="987" alt="Smart-Product-Search" src="https://github.com/user-attachments/assets/820967fd-2369-44a7-b2ac-018ab7c209c1" />
+
+
+---
+
 ## 🛠️ Tech Stack
 
 - React (Vite)
@@ -82,12 +95,14 @@ https://dummyjson.com/products/search?q=phone
 
 ---
 
+
+
 ## ⚙️ Installation
 
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/smart-product-search.git
+git clone (https://github.com/aswink-dev/Smart-Product-Search.git) 
 ```
 
 Navigate to the project
