@@ -87,7 +87,7 @@ https://dummyjson.com/products/search?q=phone
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/smart-product-search.git
+git clone (https://github.com/aswink-dev/Smart-Product-Search.git) 
 ```
 
 Navigate to the project
