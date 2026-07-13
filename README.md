@@ -18,7 +18,7 @@ A modern React application that allows users to search products with a **debounc
 
 ## 🌐 Live Demo
 
-🔗 **Live Website:** https://vercel.com/lunyferno/smart-product-search
+🔗 **Live Website:** (https://smart-product-search-rho.vercel.app/)
 
 ---
 
