@@ -16,6 +16,19 @@ A modern React application that allows users to search products with a **debounc
 
 ---
 
+## 🌐 Live Demo
+
+🔗 **Live Website:** https://vercel.com/lunyferno/smart-product-search
+
+---
+
+## 📸 Screenshot
+
+<img width="1366" height="987" alt="Smart-Product-Search" src="https://github.com/user-attachments/assets/820967fd-2369-44a7-b2ac-018ab7c209c1" />
+
+
+---
+
 ## 🛠️ Tech Stack
 
 - React (Vite)
@@ -81,6 +94,8 @@ https://dummyjson.com/products/search?q=phone
 - Error and empty states
 
 ---
+
+
 
 ## ⚙️ Installation
 
